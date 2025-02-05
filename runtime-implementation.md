@@ -1,0 +1,7 @@
+  - need to identify parts of cosmo that need compat
+    - pthread_create/`newosproc`
+    - mmap
+    - sigaction? need to look into signal processing in cosmo
+    - maybe nanotime?? windows xp sp1/2 doesn't support nanotime due to a bug but i think that might be our only issue
+    - `open`!! go does have special code for path detection on unix and windows, but cosmo handles writing windows as unix style (/c/Users/Administrator, etc.) -- do we want to unrestrict cosmo from format discrim?
+  - need to link to cosmo runtime at build and ensure go's runtime is entered within cosmo
